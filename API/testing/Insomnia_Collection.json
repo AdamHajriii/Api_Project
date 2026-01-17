@@ -1,0 +1,585 @@
+{
+    "_type": "export",
+    "__export_format": 4,
+    "__export_date": "2026-01-14T20:15:00.000Z",
+    "__export_source": "insomnia.desktop.app:v8.6.1",
+    "resources": [
+        {
+            "_id": "wrk_1",
+            "parentId": null,
+            "name": "Tunisian Family Name History API (Final v2)",
+            "description": "Complete collection with 23 requests. Includes Admin Login and Security Flow.",
+            "scope": "collection",
+            "_type": "workspace"
+        },
+        {
+            "_id": "env_1",
+            "parentId": "wrk_1",
+            "name": "Base Environment",
+            "data": {
+                "base_url": "http://127.0.0.1:5001",
+                "token": "YOUR_USER_JWT_HERE",
+                "admin_token": "YOUR_ADMIN_JWT_HERE"
+            },
+            "_type": "environment"
+        },
+        {
+            "_id": "fld_system",
+            "parentId": "wrk_1",
+            "name": "1. System",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_health",
+            "parentId": "fld_system",
+            "url": "{{ _.base_url }}/health",
+            "name": "1. Health Check",
+            "method": "GET",
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_index",
+            "parentId": "fld_system",
+            "url": "{{ _.base_url }}/",
+            "name": "2. API Info",
+            "method": "GET",
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "fld_auth",
+            "parentId": "wrk_1",
+            "name": "2. Authentication",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_register",
+            "parentId": "fld_auth",
+            "url": "{{ _.base_url }}/auth/register",
+            "name": "3. Register User",
+            "method": "POST",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"username\": \"player1\",\n  \"password\": \"password123\",\n  \"card_sequence\": [\"card1\", \"card2\"]\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_login",
+            "parentId": "fld_auth",
+            "url": "{{ _.base_url }}/auth/login",
+            "name": "4. Login (User)",
+            "method": "POST",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"username\": \"player1\",\n  \"password\": \"password123\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_login_admin",
+            "parentId": "fld_auth",
+            "url": "{{ _.base_url }}/auth/login",
+            "name": "4b. Login (Admin)",
+            "method": "POST",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"username\": \"admin\",\n  \"password\": \"password123\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_verify_cards",
+            "parentId": "fld_auth",
+            "url": "{{ _.base_url }}/auth/verify-cards",
+            "name": "5. Verify Cards (Unlock Features)",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"sequence\": [\"card1\", \"card2\"]\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_verify_groceries",
+            "parentId": "fld_auth",
+            "url": "{{ _.base_url }}/admin/verify-groceries",
+            "name": "6. Verify Groceries (Admin)",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"sequence\": [\"olive oil\", \"couscous\", \"harissa\", \"tomatoes\", \"olives\"]\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "fld_users",
+            "parentId": "wrk_1",
+            "name": "3. Users Profile",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_get_me",
+            "parentId": "fld_users",
+            "url": "{{ _.base_url }}/users/me",
+            "name": "7. Get My Profile",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_put_me",
+            "parentId": "fld_users",
+            "url": "{{ _.base_url }}/users/me",
+            "name": "8. Update Profile",
+            "method": "PUT",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"username\": \"updated_player1\",\n  \"password\": \"newpassword123\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_delete_me",
+            "parentId": "fld_users",
+            "url": "{{ _.base_url }}/users/me",
+            "name": "9. Delete Account",
+            "method": "DELETE",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_my_comments",
+            "parentId": "fld_users",
+            "url": "{{ _.base_url }}/users/me/comments",
+            "name": "10. My Comments",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_my_suggestions",
+            "parentId": "fld_users",
+            "url": "{{ _.base_url }}/users/me/suggestions",
+            "name": "11. My Suggestions",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "fld_names",
+            "parentId": "wrk_1",
+            "name": "4. Family Names",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_search_names",
+            "parentId": "fld_names",
+            "url": "{{ _.base_url }}/family-names",
+            "name": "12. Search Name",
+            "method": "GET",
+            "parameters": [
+                {
+                    "name": "search",
+                    "value": "Jemli"
+                }
+            ],
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "fld_comments",
+            "parentId": "wrk_1",
+            "name": "5. Comments",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_post_comment",
+            "parentId": "fld_comments",
+            "url": "{{ _.base_url }}/family-names/Jemli/comments",
+            "name": "13. Post Comment",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"text\": \"Test comment\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_list_comments",
+            "parentId": "fld_comments",
+            "url": "{{ _.base_url }}/family-names/Jemli/comments",
+            "name": "14. List Comments (Public)",
+            "method": "GET",
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_delete_comment",
+            "parentId": "fld_comments",
+            "url": "{{ _.base_url }}/comments/1",
+            "name": "15. Delete Comment",
+            "method": "DELETE",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "fld_suggestions",
+            "parentId": "wrk_1",
+            "name": "6. Suggestions",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_submit_suggestion",
+            "parentId": "fld_suggestions",
+            "url": "{{ _.base_url }}/suggestions",
+            "name": "16. Submit Suggestion",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"suggested_name\": \"Test Name\",\n  \"origin\": \"Test Origin\",\n  \"region\": \"Test Region\",\n  \"history\": \"Test History\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "fld_admin",
+            "parentId": "wrk_1",
+            "name": "7. Admin Dashboard",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_admin_users",
+            "parentId": "fld_admin",
+            "url": "{{ _.base_url }}/admin/users",
+            "name": "17. List All Users",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_admin_comments",
+            "parentId": "fld_admin",
+            "url": "{{ _.base_url }}/admin/comments",
+            "name": "18. List All Comments",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_admin_suggestions",
+            "parentId": "fld_admin",
+            "url": "{{ _.base_url }}/admin/suggestions",
+            "name": "19. List All Suggestions",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_admin_view_suggestion",
+            "parentId": "fld_admin",
+            "url": "{{ _.base_url }}/admin/suggestions/1",
+            "name": "20. View Suggestion",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_admin_approve",
+            "parentId": "fld_admin",
+            "url": "{{ _.base_url }}/admin/suggestions/1/approve",
+            "name": "21. Approve Suggestion",
+            "method": "PUT",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [],
+            "body": {},
+            "_type": "request"
+        },
+        {
+            "_id": "req_admin_reject",
+            "parentId": "fld_admin",
+            "url": "{{ _.base_url }}/admin/suggestions/1/reject",
+            "name": "22. Reject Suggestion",
+            "method": "PUT",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"rejection_reason\": \"Invalid data\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "fld_scoring",
+            "parentId": "wrk_1",
+            "name": "8. Scoring System Verification",
+            "description": "Sequential flow to verify points: 1. Check -> 2. Submit -> 3. Approve (+3) -> 4. Check -> 5. Submit -> 6. Reject (-1) -> 7. Check",
+            "_type": "request_group"
+        },
+        {
+            "_id": "req_score_check_1",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/users/me",
+            "name": "1. Check Initial Points",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_submit_1",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/suggestions",
+            "name": "2. Submit Test Suggestion",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"suggested_name\": \"Point Test Good\",\n  \"origin\": \"Test Origin\",\n  \"region\": \"Test Region\",\n  \"history\": \"Testing +3 points\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_verify_groceries",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/admin/verify-groceries",
+            "name": "2b. Verify Groceries (Admin)",
+            "description": "Required to unlock Admin actions (Approve/Reject).",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"sequence\": [\"olive oil\", \"couscous\", \"harissa\", \"tomatoes\", \"olives\"]\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_approve",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/admin/suggestions/1/approve",
+            "name": "3. Approve Suggestion (Admin)",
+            "description": "Approving should add +3 points. Note: Replace '1' in URL with actual suggestion ID if needed.",
+            "method": "PUT",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [],
+            "body": {},
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_check_2",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/users/me",
+            "name": "4. Verify Points (Success)",
+            "description": "Verify points increased by 3.",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_submit_2",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/suggestions",
+            "name": "5. Submit Bad Suggestion",
+            "method": "POST",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"suggested_name\": \"Point Test Bad\",\n  \"origin\": \"Bad Origin\",\n  \"region\": \"Bad Region\",\n  \"history\": \"Testing -1 point\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_reject",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/admin/suggestions/2/reject",
+            "name": "6. Reject Suggestion (Admin)",
+            "description": "Rejecting should deduct 1 point. Note: Replace '2' in URL with actual suggestion ID if needed.",
+            "method": "PUT",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.admin_token }}"
+            },
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"rejection_reason\": \"Testing point deduction\"\n}"
+            },
+            "_type": "request"
+        },
+        {
+            "_id": "req_score_check_3",
+            "parentId": "fld_scoring",
+            "url": "{{ _.base_url }}/users/me",
+            "name": "7. Verify Points (Penalty)",
+            "description": "Verify points decreased by 1.",
+            "method": "GET",
+            "authentication": {
+                "type": "bearer",
+                "token": "{{ _.token }}"
+            },
+            "headers": [],
+            "_type": "request"
+        }
+    ]
+}

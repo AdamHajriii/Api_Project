@@ -1,0 +1,9 @@
+flask
+flask-smorest
+marshmallow
+python-dotenv
+flask-sqlalchemy
+flask-jwt-extended
+passlib
+flask-cors
+

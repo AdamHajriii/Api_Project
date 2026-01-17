@@ -1,0 +1,1005 @@
+{
+  "family_names": [
+    {
+      "id": 1,
+      "name": "Jemli",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Beautiful, handsome - from the Arabic word 'jamil'",
+      "history": "The Jemli family name is a commonly found surname in Tunisia, with approximately 60,000 recorded bearers, especially concentrated in the Sfax region. Tunisian family names often derive from tribal affiliations, geographic origins, occupations, or honorific titles. The '-i' suffix indicates this is a nisba name, which became a family identifier.",
+      "first_recorded": "Database records show 60,000 bearers in Tunisia",
+      "count": 60000,
+      "rank": "#5 most common in Tunisia"
+    },
+    {
+      "id": 2,
+      "name": "Gharbi",
+      "origin": "Kef and Northwestern Tunisia",
+      "meaning": "Western, from the west - derived from the Arabic word 'gharb'",
+      "history": "The Gharbi family name is widespread in Tunisia and historically associated with families originating from the western regions of the country, particularly the Kef area. Geographic orientation played an important role in the formation of Tunisian surnames.",
+      "first_recorded": "Database records show approximately 38,000 bearers in Tunisia",
+      "count": 38000,
+      "rank": "#2 most common in Tunisia"
+    },
+    {
+      "id": 3,
+      "name": "Hammami",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Related to baths or bathhouses - from the Arabic word 'hammam'",
+      "history": "The Hammami family name is very common in Tunisia and historically linked to Kairouan, a major religious and cultural center. The name likely originated from ancestors who lived near or worked in public bathhouses.",
+      "first_recorded": "Database records show approximately 35,000 bearers in Tunisia",
+      "count": 35000,
+      "rank": "#3 most common in Tunisia"
+    },
+    {
+      "id": 4,
+      "name": "Dridi",
+      "origin": "Sidi Bouzid, Tunisia",
+      "meaning": "Derived from tribal roots linked to central Tunisia",
+      "history": "The Dridi family name is strongly associated with central Tunisia, particularly the Sidi Bouzid region. Many families with this surname trace their origins to rural and tribal communities that later spread across the country.",
+      "first_recorded": "Database records show approximately 31,000 bearers in Tunisia",
+      "count": 31000,
+      "rank": "#6 most common in Tunisia"
+    },
+    {
+      "id": 5,
+      "name": "Ayari",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Derived from the Ayar or Ayari tribal name",
+      "history": "The Ayari family name is a well-known Tunisian surname rooted in tribal ancestry from the Kairouan region. Tribal-based surnames are among the oldest naming traditions in Tunisia and often indicate lineage and social status.",
+      "first_recorded": "Database records show approximately 29,000 bearers in Tunisia",
+      "count": 29000,
+      "rank": "#8 most common in Tunisia"
+    },
+    {
+      "id": 6,
+      "name": "Sassi",
+      "origin": "Sousse, Tunisia",
+      "meaning": "Rocky land or coastal terrain",
+      "history": "The Sassi family name is especially common in coastal Tunisia, particularly in Sousse and surrounding areas. The surname likely reflects geographic characteristics of the land or the original settlement.",
+      "first_recorded": "Database records show approximately 27,000 bearers in Tunisia",
+      "count": 27000,
+      "rank": "#10 most common in Tunisia"
+    },
+    {
+      "id": 7,
+      "name": "Hamdi",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Praise, gratitude - from the Arabic root 'hamd'",
+      "history": "The Hamdi surname is widespread in Tunisia and particularly prominent in the capital region of Tunis. The name originates from religious and moral values and was initially a personal name before becoming hereditary.",
+      "first_recorded": "Database records show approximately 27,000 bearers in Tunisia",
+      "count": 27000,
+      "rank": "#12 most common in Tunisia"
+    },
+    {
+      "id": 8,
+      "name": "Riahi",
+      "origin": "Bizerte, Tunisia",
+      "meaning": "Windy, breezy - from the Arabic word 'riyah'",
+      "history": "The Riahi family name is historically linked to northern coastal regions of Tunisia, especially Bizerte. Nature-based surnames were common among families living in exposed or coastal environments.",
+      "first_recorded": "Database records show approximately 23,000 bearers in Tunisia",
+      "count": 23000,
+      "rank": "#16 most common in Tunisia"
+    },
+    {
+      "id": 9,
+      "name": "Abidi",
+      "origin": "Gabès, Tunisia",
+      "meaning": "Worshipper, servant of God - from the Arabic word 'abid'",
+      "history": "The Abidi surname has strong religious roots and is particularly associated with southern Tunisia, including Gabès. Such surnames often originate from respected ancestors known for religious devotion.",
+      "first_recorded": "Database records show approximately 23,000 bearers in Tunisia",
+      "count": 23000,
+      "rank": "#17 most common in Tunisia"
+    },
+    {
+      "id": 10,
+      "name": "Bourguiba",
+      "origin": "Monastir, Tunisia",
+      "meaning": "From Bourguiba (historical village name)",
+      "history": "The Bourguiba family name originates from the Monastir region. This surname gained national prominence through Habib Bourguiba, the first President of Tunisia after independence. The name likely derives from a historical locality or village.",
+      "first_recorded": "Database records show 12,000 bearers in Tunisia",
+      "count": 12000,
+      "rank": "#47 most common in Tunisia"
+    },
+    {
+      "id": 11,
+      "name": "Saidi",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Happy, fortunate - from the Arabic word 'sa‘id'",
+      "history": "The Saidi family name originates mainly from the Kairouan region, a historical religious center. Many Tunisian surnames like Saidi come from personal names associated with positive qualities and were later adopted as hereditary family names.",
+      "first_recorded": "Database records show approximately 22,000 bearers in Tunisia",
+      "count": 22000,
+      "rank": "#19 most common in Tunisia"
+    },
+    {
+      "id": 12,
+      "name": "Mansour",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Victorious - from the Arabic word 'mansur'",
+      "history": "The Mansour family name is common in Sfax and surrounding regions. It originated as a personal name expressing strength and victory and later became a family identifier passed down through generations.",
+      "first_recorded": "Database records show approximately 22,000 bearers in Tunisia",
+      "count": 22000,
+      "rank": "#18 most common in Tunisia"
+    },
+    {
+      "id": 13,
+      "name": "Nasri",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Supporter, helper - from the Arabic root 'nasr'",
+      "history": "The Nasri family name is strongly associated with the Tunis region. It reflects values of solidarity and support and likely originated from an ancestor known for leadership or communal assistance.",
+      "first_recorded": "Database records show approximately 20,000 bearers in Tunisia",
+      "count": 20000,
+      "rank": "#21 most common in Tunisia"
+    },
+    {
+      "id": 14,
+      "name": "Amri",
+      "origin": "Zaghouan, Tunisia",
+      "meaning": "Long-lived, enduring - from the Arabic root 'omar'",
+      "history": "The Amri surname is historically linked to the Zaghouan region. Many families bearing this name trace their lineage to tribal groups that settled in northern Tunisia.",
+      "first_recorded": "Database records show approximately 18,000 bearers in Tunisia",
+      "count": 18000,
+      "rank": "#23 most common in Tunisia"
+    },
+    {
+      "id": 15,
+      "name": "Abid",
+      "origin": "Gabès, Tunisia",
+      "meaning": "Servant (of God) - from the Arabic word 'abd'",
+      "history": "The Abid family name is widespread in southern Tunisia, especially Gabès. It has religious origins and reflects devotion-based naming traditions common in the region.",
+      "first_recorded": "Database records show approximately 18,000 bearers in Tunisia",
+      "count": 18000,
+      "rank": "#22 most common in Tunisia"
+    },
+    {
+      "id": 16,
+      "name": "Hamza",
+      "origin": "Kasserine, Tunisia",
+      "meaning": "Lion, strength",
+      "history": "The Hamza surname is common in western Tunisia, particularly Kasserine. It originated from a respected personal name associated with bravery and strength.",
+      "first_recorded": "Database records show approximately 17,000 bearers in Tunisia",
+      "count": 17000,
+      "rank": "#24 most common in Tunisia"
+    },
+    {
+      "id": 17,
+      "name": "Farhat",
+      "origin": "Béja, Tunisia",
+      "meaning": "Joy, happiness",
+      "history": "The Farhat family name is historically associated with Béja and nearby agricultural regions. Many families adopted surnames expressing positive emotions or admired traits.",
+      "first_recorded": "Database records show approximately 17,000 bearers in Tunisia",
+      "count": 17000,
+      "rank": "#26 most common in Tunisia"
+    },
+    {
+      "id": 18,
+      "name": "Amara",
+      "origin": "Gafsa, Tunisia",
+      "meaning": "Eternal, long-lived",
+      "history": "The Amara surname is linked to southern and southwestern Tunisia, especially Gafsa. It likely originated from tribal ancestry and personal names expressing longevity.",
+      "first_recorded": "Database records show approximately 17,000 bearers in Tunisia",
+      "count": 17000,
+      "rank": "#27 most common in Tunisia"
+    },
+    {
+      "id": 19,
+      "name": "Khalifa",
+      "origin": "Mahdia, Tunisia",
+      "meaning": "Successor, leader",
+      "history": "The Khalifa family name is common in Mahdia and coastal regions. It often indicates an ancestor who held leadership, religious, or administrative authority.",
+      "first_recorded": "Database records show approximately 16,500 bearers in Tunisia",
+      "count": 16500,
+      "rank": "#28 most common in Tunisia"
+    },
+    {
+      "id": 20,
+      "name": "Mabrouk",
+      "origin": "Sidi Bouzid, Tunisia",
+      "meaning": "Blessed, fortunate",
+      "history": "The Mabrouk family name is deeply rooted in central Tunisia. It originated as a congratulatory title given to a respected ancestor and later became hereditary.",
+      "first_recorded": "Database records show approximately 16,000 bearers in Tunisia",
+      "count": 16000,
+      "rank": "#29 most common in Tunisia"
+    },
+    {
+      "id": 21,
+      "name": "Souissi",
+      "origin": "Ariana, Tunisia",
+      "meaning": "From the Sous / Souis area",
+      "history": "The Souissi surname is associated with northern suburbs of Tunis, especially Ariana. It is a geographic nisba surname indicating origin from a specific locality.",
+      "first_recorded": "Database records show approximately 16,000 bearers in Tunisia",
+      "count": 16000,
+      "rank": "#30 most common in Tunisia"
+    },
+    {
+      "id": 22,
+      "name": "Ibrahim",
+      "origin": "Tataouine, Tunisia",
+      "meaning": "Father of many - biblical and Quranic origin",
+      "history": "The Ibrahim surname is common in southern Tunisia. It originated from a widely respected religious name and later became hereditary.",
+      "first_recorded": "Database records show approximately 16,000 bearers in Tunisia",
+      "count": 16000,
+      "rank": "#31 most common in Tunisia"
+    },
+    {
+      "id": 23,
+      "name": "Hassen",
+      "origin": "Monastir, Tunisia",
+      "meaning": "Good, handsome",
+      "history": "The Hassen family name is strongly linked to Monastir and the Sahel region. It evolved from a personal name expressing admired qualities.",
+      "first_recorded": "Database records show approximately 16,000 bearers in Tunisia",
+      "count": 16000,
+      "rank": "#32 most common in Tunisia"
+    },
+    {
+      "id": 24,
+      "name": "Bouaziz",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Father of Aziz, blessed",
+      "history": "The Bouaziz surname is rooted in central Tunisia. It follows the traditional 'Bou-' naming pattern, indicating lineage or descent.",
+      "first_recorded": "Database records show approximately 15,700 bearers in Tunisia",
+      "count": 15700,
+      "rank": "#33 most common in Tunisia"
+    },
+    {
+      "id": 25,
+      "name": "Bahri",
+      "origin": "Bizerte, Tunisia",
+      "meaning": "Maritime, sea-related",
+      "history": "The Bahri family name originates from coastal northern Tunisia. It reflects maritime livelihoods and seafaring traditions.",
+      "first_recorded": "Database records show approximately 15,600 bearers in Tunisia",
+      "count": 15600,
+      "rank": "#34 most common in Tunisia"
+    },
+    {
+      "id": 26,
+      "name": "Triki",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Derived from a local family or tribal name",
+      "history": "The Triki surname is particularly common in Sfax. It is associated with long-established merchant and urban families.",
+      "first_recorded": "Database records show approximately 15,400 bearers in Tunisia",
+      "count": 15400,
+      "rank": "#35 most common in Tunisia"
+    },
+    {
+      "id": 27,
+      "name": "Hamouda",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Highly praised",
+      "history": "The Hamouda family name has historical links to ruling and elite families in Tunis. It originates from honorific and religious naming traditions.",
+      "first_recorded": "Database records show approximately 15,300 bearers in Tunisia",
+      "count": 15300,
+      "rank": "#37 most common in Tunisia"
+    },
+    {
+      "id": 28,
+      "name": "Selmi",
+      "origin": "Siliana, Tunisia",
+      "meaning": "Peaceful, safe",
+      "history": "The Selmi surname is associated with northwestern Tunisia. It reflects moral qualities and peaceful character attributed to early ancestors.",
+      "first_recorded": "Database records show approximately 14,800 bearers in Tunisia",
+      "count": 14800,
+      "rank": "#38 most common in Tunisia"
+    },
+    {
+      "id": 29,
+      "name": "Labidi",
+      "origin": "Kasserine, Tunisia",
+      "meaning": "Descendant of Abid",
+      "history": "The Labidi family name originates from central-western Tunisia. It follows the nisba naming tradition, indicating descent or association.",
+      "first_recorded": "Database records show approximately 14,700 bearers in Tunisia",
+      "count": 14700,
+      "rank": "#39 most common in Tunisia"
+    },
+    {
+      "id": 30,
+      "name": "Belhadj",
+      "origin": "Tozeur, Tunisia",
+      "meaning": "One who completed the pilgrimage (Hajj)",
+      "history": "The Belhadj surname is associated with southern Tunisia and indicates an ancestor who performed the pilgrimage to Mecca, a significant social honor.",
+      "first_recorded": "Database records show approximately 14,500 bearers in Tunisia",
+      "count": 14500,
+      "rank": "#40 most common in Tunisia"
+    },
+    {
+      "id": 31,
+      "name": "Saleh",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Righteous, virtuous",
+      "history": "The Saleh family name is historically associated with Kairouan, a major religious center. It originated from a personal name given to individuals known for moral integrity and later became hereditary.",
+      "first_recorded": "Database records show approximately 14,400 bearers in Tunisia",
+      "count": 14400,
+      "rank": "#42 most common in Tunisia"
+    },
+    {
+      "id": 32,
+      "name": "Mansouri",
+      "origin": "Monastir, Tunisia",
+      "meaning": "Descendant of Mansour",
+      "history": "The Mansouri surname is common in the Sahel region, particularly Monastir. It follows the nisba tradition, indicating descent from an ancestor named Mansour.",
+      "first_recorded": "Database records show approximately 13,900 bearers in Tunisia",
+      "count": 13900,
+      "rank": "#43 most common in Tunisia"
+    },
+    {
+      "id": 33,
+      "name": "Tounsi",
+      "origin": "Tunis, Tunisia",
+      "meaning": "The Tunisian / from Tunis",
+      "history": "The Tounsi family name originates from the capital region and was often given to families who moved elsewhere and were identified by their origin from Tunis.",
+      "first_recorded": "Database records show approximately 13,200 bearers in Tunisia",
+      "count": 13200,
+      "rank": "#44 most common in Tunisia"
+    },
+    {
+      "id": 34,
+      "name": "Toumi",
+      "origin": "Mahdia, Tunisia",
+      "meaning": "Derived from a diminutive personal name",
+      "history": "The Toumi surname is associated with coastal central Tunisia. It likely originated from a shortened personal name that became hereditary.",
+      "first_recorded": "Database records show approximately 13,000 bearers in Tunisia",
+      "count": 13000,
+      "rank": "#45 most common in Tunisia"
+    },
+    {
+      "id": 35,
+      "name": "Bouzid",
+      "origin": "Sidi Bouzid, Tunisia",
+      "meaning": "Father of Zaid, blessed increase",
+      "history": "The Bouzid family name is strongly linked to central Tunisia. The 'Bou-' prefix indicates lineage, referring to descent from an ancestor named Zaid.",
+      "first_recorded": "Database records show approximately 12,900 bearers in Tunisia",
+      "count": 12900,
+      "rank": "#46 most common in Tunisia"
+    },
+    {
+      "id": 36,
+      "name": "Barhoumi",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Derived from Barhoum, a local or personal name",
+      "history": "The Barhoumi surname is common in Sfax and surrounding regions. It likely originated from a personal nickname that later became a family name.",
+      "first_recorded": "Database records show approximately 12,600 bearers in Tunisia",
+      "count": 12600,
+      "rank": "#47 most common in Tunisia"
+    },
+    {
+      "id": 37,
+      "name": "Obaid",
+      "origin": "Médenine, Tunisia",
+      "meaning": "Small servant, humble worshipper",
+      "history": "The Obaid family name is associated with southeastern Tunisia. It reflects religious humility and devotion-based naming traditions.",
+      "first_recorded": "Database records show approximately 12,500 bearers in Tunisia",
+      "count": 12500,
+      "rank": "#48 most common in Tunisia"
+    },
+    {
+      "id": 38,
+      "name": "Haddad",
+      "origin": "Nabeul, Tunisia",
+      "meaning": "Blacksmith",
+      "history": "The Haddad surname is an occupational family name common in Cap Bon. It refers to ancestors who worked as blacksmiths, a respected craft.",
+      "first_recorded": "Database records show approximately 12,500 bearers in Tunisia",
+      "count": 12500,
+      "rank": "#49 most common in Tunisia"
+    },
+    {
+      "id": 39,
+      "name": "Sellami",
+      "origin": "Jendouba, Tunisia",
+      "meaning": "Associated with peace or safety",
+      "history": "The Sellami family name is found mainly in northwestern Tunisia. It reflects moral qualities valued within the community.",
+      "first_recorded": "Database records show approximately 12,400 bearers in Tunisia",
+      "count": 12400,
+      "rank": "#50 most common in Tunisia"
+    },
+    {
+      "id": 40,
+      "name": "Zouari",
+      "origin": "Zarzis, Tunisia",
+      "meaning": "From the Zouara/Zouari area",
+      "history": "The Zouari surname originates from southeastern Tunisia and reflects geographic and Amazigh-Arab cultural blending.",
+      "first_recorded": "Database records show approximately 11,800 bearers in Tunisia",
+      "count": 11800,
+      "rank": "#55 most common in Tunisia"
+    },
+    {
+      "id": 41,
+      "name": "Cherni",
+      "origin": "Siliana, Tunisia",
+      "meaning": "Derived from a local or descriptive root",
+      "history": "The Cherni family name is associated with rural northwestern Tunisia. It likely originated from a nickname or descriptive trait.",
+      "first_recorded": "Database records show approximately 11,500 bearers in Tunisia",
+      "count": 11500,
+      "rank": "#57 most common in Tunisia"
+    },
+    {
+      "id": 42,
+      "name": "Kammoun",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Cumin - spice-related surname",
+      "history": "The Kammoun surname is linked to Sfax and trade-related families. It likely originated from spice merchants or traders.",
+      "first_recorded": "Database records show approximately 11,300 bearers in Tunisia",
+      "count": 11300,
+      "rank": "#58 most common in Tunisia"
+    },
+    {
+      "id": 43,
+      "name": "Ben Salah",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Son of Salah",
+      "history": "The Ben Salah family name follows the patronymic tradition. It originated from descent from an ancestor named Salah.",
+      "first_recorded": "Database records show approximately 11,000 bearers in Tunisia",
+      "count": 11000,
+      "rank": "#60 most common in Tunisia"
+    },
+    {
+      "id": 44,
+      "name": "Benzarti",
+      "origin": "Bizerte, Tunisia",
+      "meaning": "From Bizerte",
+      "history": "The Benzarti surname clearly indicates origin from the city of Bizerte. Such surnames were often given to families who migrated elsewhere.",
+      "first_recorded": "Database records show approximately 10,800 bearers in Tunisia",
+      "count": 10800,
+      "rank": "#62 most common in Tunisia"
+    },
+    {
+      "id": 45,
+      "name": "Marzougui",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Associated with sustenance or provision",
+      "history": "The Marzougui surname is common in Sfax and central Tunisia. It derives from a personal name indicating prosperity or livelihood.",
+      "first_recorded": "Database records show approximately 10,500 bearers in Tunisia",
+      "count": 10500,
+      "rank": "#65 most common in Tunisia"
+    },
+    {
+      "id": 46,
+      "name": "Baccouche",
+      "origin": "Monastir, Tunisia",
+      "meaning": "Derived from a nickname or Turkish influence",
+      "history": "The Baccouche family name reflects Ottoman-era linguistic influence, common in the Sahel region.",
+      "first_recorded": "Database records show approximately 10,300 bearers in Tunisia",
+      "count": 10300,
+      "rank": "#67 most common in Tunisia"
+    },
+    {
+      "id": 47,
+      "name": "Chouchane",
+      "origin": "Sousse, Tunisia",
+      "meaning": "Possibly derived from a personal or occupational term",
+      "history": "The Chouchane surname is associated with coastal Sahel regions and reflects urban family naming traditions.",
+      "first_recorded": "Database records show approximately 10,000 bearers in Tunisia",
+      "count": 10000,
+      "rank": "#70 most common in Tunisia"
+    },
+    {
+      "id": 48,
+      "name": "Rekik",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Thin, delicate",
+      "history": "The Rekik family name likely originated as a descriptive nickname and became hereditary within urban communities.",
+      "first_recorded": "Database records show approximately 9,800 bearers in Tunisia",
+      "count": 9800,
+      "rank": "#72 most common in Tunisia"
+    },
+    {
+      "id": 49,
+      "name": "Bensaid",
+      "origin": "Nabeul, Tunisia",
+      "meaning": "Son of Said",
+      "history": "The Bensaid surname follows the patronymic tradition common in Cap Bon and coastal regions.",
+      "first_recorded": "Database records show approximately 9,600 bearers in Tunisia",
+      "count": 9600,
+      "rank": "#75 most common in Tunisia"
+    },
+    {
+      "id": 50,
+      "name": "Chaabane",
+      "origin": "Gafsa, Tunisia",
+      "meaning": "Born in the month of Shaaban",
+      "history": "The Chaabane family name originates from religious calendar-based naming traditions common in southern Tunisia.",
+      "first_recorded": "Database records show approximately 9,400 bearers in Tunisia",
+      "count": 9400,
+      "rank": "#78 most common in Tunisia"
+    },
+    {
+      "id": 51,
+      "name": "Ben Ali",
+      "origin": "Sousse, Tunisia",
+      "meaning": "Son of Ali",
+      "history": "The Ben Ali family name follows the patronymic naming tradition and is historically common in the Sahel region, particularly Sousse. It indicates descent from an ancestor named Ali.",
+      "first_recorded": "Database records show approximately 9,200 bearers in Tunisia",
+      "count": 9200,
+      "rank": "#80 most common in Tunisia"
+    },
+    {
+      "id": 52,
+      "name": "Bahloul",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Cheerful, humorous",
+      "history": "The Bahloul family name is associated with central Tunisia. It originated as a nickname describing personality traits and later became hereditary.",
+      "first_recorded": "Database records show approximately 9,000 bearers in Tunisia",
+      "count": 9000,
+      "rank": "#82 most common in Tunisia"
+    },
+    {
+      "id": 53,
+      "name": "Kefi",
+      "origin": "Le Kef, Tunisia",
+      "meaning": "From Le Kef",
+      "history": "The Kefi surname clearly indicates geographic origin from the city of Le Kef. Such surnames were often adopted when families migrated to other regions.",
+      "first_recorded": "Database records show approximately 8,800 bearers in Tunisia",
+      "count": 8800,
+      "rank": "#85 most common in Tunisia"
+    },
+    {
+      "id": 54,
+      "name": "Jaziri",
+      "origin": "Djerba (Médenine), Tunisia",
+      "meaning": "Island dweller - from 'jazira'",
+      "history": "The Jaziri family name originates from island regions, especially Djerba. It reflects geographic identity and migration history.",
+      "first_recorded": "Database records show approximately 8,600 bearers in Tunisia",
+      "count": 8600,
+      "rank": "#87 most common in Tunisia"
+    },
+    {
+      "id": 55,
+      "name": "Ksouri",
+      "origin": "Tataouine, Tunisia",
+      "meaning": "From a ksar (fortified village)",
+      "history": "The Ksouri surname is linked to southern Tunisia and refers to ancestors originating from fortified villages known as ksour.",
+      "first_recorded": "Database records show approximately 8,400 bearers in Tunisia",
+      "count": 8400,
+      "rank": "#90 most common in Tunisia"
+    },
+    {
+      "id": 56,
+      "name": "Hachicha",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Derived from a plant-related nickname",
+      "history": "The Hachicha family name likely originated from agricultural or herbal associations common in central Tunisia.",
+      "first_recorded": "Database records show approximately 8,200 bearers in Tunisia",
+      "count": 8200,
+      "rank": "#92 most common in Tunisia"
+    },
+    {
+      "id": 57,
+      "name": "Ghannouchi",
+      "origin": "Gabès, Tunisia",
+      "meaning": "From El Hamma / Ghannouch area",
+      "history": "The Ghannouchi surname originates from the Gabès region, specifically linked to the Ghannouch area. It is a classic nisba surname.",
+      "first_recorded": "Database records show approximately 8,000 bearers in Tunisia",
+      "count": 8000,
+      "rank": "#95 most common in Tunisia"
+    },
+    {
+      "id": 58,
+      "name": "Masmoudi",
+      "origin": "Mahdia, Tunisia",
+      "meaning": "Descendant of the Masmouda tribe",
+      "history": "The Masmoudi family name traces its roots to the ancient Masmouda Berber tribe. It is common in the Sahel and coastal regions.",
+      "first_recorded": "Database records show approximately 7,800 bearers in Tunisia",
+      "count": 7800,
+      "rank": "#98 most common in Tunisia"
+    },
+    {
+      "id": 59,
+      "name": "Karray",
+      "origin": "Monastir, Tunisia",
+      "meaning": "Derived from a personal or tribal name",
+      "history": "The Karray surname is associated with the Sahel region. It likely originated from a local family or tribal identifier.",
+      "first_recorded": "Database records show approximately 7,600 bearers in Tunisia",
+      "count": 7600,
+      "rank": "#100 most common in Tunisia"
+    },
+    {
+      "id": 60,
+      "name": "Ben Youssef",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Son of Youssef",
+      "history": "The Ben Youssef surname follows the patronymic tradition and is historically linked to the capital and major urban centers.",
+      "first_recorded": "Database records show approximately 7,500 bearers in Tunisia",
+      "count": 7500,
+      "rank": "#102 most common in Tunisia"
+    },
+    {
+      "id": 61,
+      "name": "Tlili",
+      "origin": "Gafsa, Tunisia",
+      "meaning": "Associated with greenery or pasture",
+      "history": "The Tlili family name originates from southwestern Tunisia and reflects environmental and pastoral influences.",
+      "first_recorded": "Database records show approximately 7,300 bearers in Tunisia",
+      "count": 7300,
+      "rank": "#105 most common in Tunisia"
+    },
+    {
+      "id": 62,
+      "name": "Skhiri",
+      "origin": "Zaghouan, Tunisia",
+      "meaning": "Derived from a local place name",
+      "history": "The Skhiri surname is associated with mountainous regions of Zaghouan and reflects geographic origin.",
+      "first_recorded": "Database records show approximately 7,100 bearers in Tunisia",
+      "count": 7100,
+      "rank": "#108 most common in Tunisia"
+    },
+    {
+      "id": 63,
+      "name": "Ben Amor",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Son of Amor",
+      "history": "The Ben Amor family name follows the patronymic tradition and is common in southern and central Tunisia.",
+      "first_recorded": "Database records show approximately 7,000 bearers in Tunisia",
+      "count": 7000,
+      "rank": "#110 most common in Tunisia"
+    },
+    {
+      "id": 64,
+      "name": "Zoghlami",
+      "origin": "Kasserine, Tunisia",
+      "meaning": "Derived from a local tribal name",
+      "history": "The Zoghlami surname is linked to western Tunisia and likely originated from a tribal or clan identifier.",
+      "first_recorded": "Database records show approximately 6,800 bearers in Tunisia",
+      "count": 6800,
+      "rank": "#113 most common in Tunisia"
+    },
+    {
+      "id": 65,
+      "name": "Jlassi",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Associated with sitting or teaching circles",
+      "history": "The Jlassi family name is historically linked to scholarly and religious circles in Kairouan.",
+      "first_recorded": "Database records show approximately 6,600 bearers in Tunisia",
+      "count": 6600,
+      "rank": "#115 most common in Tunisia"
+    },
+    {
+      "id": 66,
+      "name": "Bouhlel",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Derived from a personal nickname",
+      "history": "The Bouhlel surname follows the 'Bou-' lineage tradition and is common among Sfaxian families.",
+      "first_recorded": "Database records show approximately 6,500 bearers in Tunisia",
+      "count": 6500,
+      "rank": "#118 most common in Tunisia"
+    },
+    {
+      "id": 67,
+      "name": "Slim",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Healthy, intact",
+      "history": "The Slim family name originates from a personal name and became hereditary in urban centers like Tunis.",
+      "first_recorded": "Database records show approximately 6,300 bearers in Tunisia",
+      "count": 6300,
+      "rank": "#120 most common in Tunisia"
+    },
+    {
+      "id": 68,
+      "name": "Ben Hmida",
+      "origin": "Zarzis, Tunisia",
+      "meaning": "Son of Hmida",
+      "history": "The Ben Hmida surname is common in southeastern Tunisia and reflects lineage-based naming traditions.",
+      "first_recorded": "Database records show approximately 6,100 bearers in Tunisia",
+      "count": 6100,
+      "rank": "#123 most common in Tunisia"
+    },
+    {
+      "id": 69,
+      "name": "Bouslama",
+      "origin": "Siliana, Tunisia",
+      "meaning": "Associated with peace or submission",
+      "history": "The Bouslama family name is linked to northwestern Tunisia and religious naming traditions.",
+      "first_recorded": "Database records show approximately 6,000 bearers in Tunisia",
+      "count": 6000,
+      "rank": "#125 most common in Tunisia"
+    },
+    {
+      "id": 70,
+      "name": "Zribi",
+      "origin": "Nabeul, Tunisia",
+      "meaning": "Associated with cultivated land",
+      "history": "The Zribi surname is associated with Cap Bon and agricultural communities.",
+      "first_recorded": "Database records show approximately 5,800 bearers in Tunisia",
+      "count": 5800,
+      "rank": "#128 most common in Tunisia"
+    },
+    {
+      "id": 71,
+      "name": "Ben Jannet",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Son of Jannet",
+      "history": "The Ben Jannet surname follows patronymic tradition and is particularly common in Sfax.",
+      "first_recorded": "Database records show approximately 5,700 bearers in Tunisia",
+      "count": 5700,
+      "rank": "#130 most common in Tunisia"
+    },
+    {
+      "id": 72,
+      "name": "Chatti",
+      "origin": "Gabès, Tunisia",
+      "meaning": "From the coast or shore",
+      "history": "The Chatti surname is linked to coastal southern Tunisia and maritime activity.",
+      "first_recorded": "Database records show approximately 5,600 bearers in Tunisia",
+      "count": 5600,
+      "rank": "#132 most common in Tunisia"
+    },
+    {
+      "id": 73,
+      "name": "Maatoug",
+      "origin": "Kébili, Tunisia",
+      "meaning": "Derived from a local or descriptive term",
+      "history": "The Maatoug family name is associated with desert and oasis regions of southern Tunisia.",
+      "first_recorded": "Database records show approximately 5,500 bearers in Tunisia",
+      "count": 5500,
+      "rank": "#135 most common in Tunisia"
+    },
+    {
+      "id": 74,
+      "name": "Ben Salem",
+      "origin": "Béja, Tunisia",
+      "meaning": "Son of Salem",
+      "history": "The Ben Salem surname follows patronymic naming traditions and is common in northwestern Tunisia.",
+      "first_recorded": "Database records show approximately 5,400 bearers in Tunisia",
+      "count": 5400,
+      "rank": "#138 most common in Tunisia"
+    },
+    {
+      "id": 75,
+      "name": "Khouaja",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Merchant, respected elder",
+      "history": "The Khouaja family name reflects Ottoman-era commercial and social titles used in Tunis.",
+      "first_recorded": "Database records show approximately 5,300 bearers in Tunisia",
+      "count": 5300,
+      "rank": "#140 most common in Tunisia"
+    },
+    {
+      "id": 76,
+      "name": "Ben Brahim",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Son of Brahim",
+      "history": "The Ben Brahim surname is rooted in central Tunisia and follows patronymic naming conventions.",
+      "first_recorded": "Database records show approximately 5,200 bearers in Tunisia",
+      "count": 5200,
+      "rank": "#142 most common in Tunisia"
+    },
+    {
+      "id": 77,
+      "name": "Jouini",
+      "origin": "Manouba, Tunisia",
+      "meaning": "From the Jouine area",
+      "history": "The Jouini surname reflects geographic origin and is common around the Manouba region.",
+      "first_recorded": "Database records show approximately 5,100 bearers in Tunisia",
+      "count": 5100,
+      "rank": "#145 most common in Tunisia"
+    },
+    {
+      "id": 78,
+      "name": "Boukhris",
+      "origin": "Mahdia, Tunisia",
+      "meaning": "Derived from a descriptive or personal name",
+      "history": "The Boukhris family name follows the 'Bou-' lineage tradition common in coastal Tunisia.",
+      "first_recorded": "Database records show approximately 5,000 bearers in Tunisia",
+      "count": 5000,
+      "rank": "#147 most common in Tunisia"
+    },
+    {
+      "id": 79,
+      "name": "Ben Mustapha",
+      "origin": "Sousse, Tunisia",
+      "meaning": "Son of Mustapha",
+      "history": "The Ben Mustapha surname is common in the Sahel region and follows traditional patronymic naming.",
+      "first_recorded": "Database records show approximately 4,900 bearers in Tunisia",
+      "count": 4900,
+      "rank": "#150 most common in Tunisia"
+    },
+    {
+      "id": 80,
+      "name": "Dali",
+      "origin": "Kef, Tunisia",
+      "meaning": "Hanging vine, grape-related",
+      "history": "The Dali surname is associated with agricultural regions in northwestern Tunisia.",
+      "first_recorded": "Database records show approximately 4,800 bearers in Tunisia",
+      "count": 4800,
+      "rank": "#152 most common in Tunisia"
+    },
+    {
+      "id": 81,
+      "name": "Ben Mahmoud",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Son of Mahmoud",
+      "history": "The Ben Mahmoud surname follows traditional patronymic naming and is widely present in southern and coastal Tunisia.",
+      "first_recorded": "Database records show approximately 4,700 bearers in Tunisia",
+      "count": 4700,
+      "rank": "#155 most common in Tunisia"
+    },
+    {
+      "id": 82,
+      "name": "Kammoun",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Cumin (spice-related)",
+      "history": "The Kammoun family name likely originated as an occupational or nickname related to spice trade or agriculture.",
+      "first_recorded": "Database records show approximately 4,600 bearers in Tunisia",
+      "count": 4600,
+      "rank": "#158 most common in Tunisia"
+    },
+    {
+      "id": 83,
+      "name": "Ben Fredj",
+      "origin": "Zaghouan, Tunisia",
+      "meaning": "Son of Fredj",
+      "history": "The Ben Fredj surname is rooted in central Tunisia and reflects lineage-based naming traditions.",
+      "first_recorded": "Database records show approximately 4,500 bearers in Tunisia",
+      "count": 4500,
+      "rank": "#160 most common in Tunisia"
+    },
+    {
+      "id": 84,
+      "name": "Hadj Ali",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Ali who performed the pilgrimage",
+      "history": "The Hadj Ali surname combines religious honorifics with personal names, common in urban centers.",
+      "first_recorded": "Database records show approximately 4,400 bearers in Tunisia",
+      "count": 4400,
+      "rank": "#162 most common in Tunisia"
+    },
+    {
+      "id": 85,
+      "name": "Ben Cheikh",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Son of the Sheikh",
+      "history": "The Ben Cheikh surname historically indicated descent from a religious or scholarly figure.",
+      "first_recorded": "Database records show approximately 4,300 bearers in Tunisia",
+      "count": 4300,
+      "rank": "#165 most common in Tunisia"
+    },
+    {
+      "id": 86,
+      "name": "Zayani",
+      "origin": "Kasserine, Tunisia",
+      "meaning": "Associated with adornment or beauty",
+      "history": "The Zayani family name is linked to western Tunisia and may trace back to tribal or descriptive origins.",
+      "first_recorded": "Database records show approximately 4,200 bearers in Tunisia",
+      "count": 4200,
+      "rank": "#168 most common in Tunisia"
+    },
+    {
+      "id": 87,
+      "name": "Bennour",
+      "origin": "Monastir, Tunisia",
+      "meaning": "Son of Nour (light)",
+      "history": "The Bennour surname reflects patronymic lineage and is common in Sahel coastal cities.",
+      "first_recorded": "Database records show approximately 4,100 bearers in Tunisia",
+      "count": 4100,
+      "rank": "#170 most common in Tunisia"
+    },
+    {
+      "id": 88,
+      "name": "Mrad",
+      "origin": "Nabeul, Tunisia",
+      "meaning": "Desired or intended",
+      "history": "The Mrad family name originates from personal naming traditions and is common in Cap Bon.",
+      "first_recorded": "Database records show approximately 4,000 bearers in Tunisia",
+      "count": 4000,
+      "rank": "#173 most common in Tunisia"
+    },
+    {
+      "id": 89,
+      "name": "Ben Othman",
+      "origin": "Bizerte, Tunisia",
+      "meaning": "Son of Othman",
+      "history": "The Ben Othman surname follows patronymic tradition and is common in northern Tunisia.",
+      "first_recorded": "Database records show approximately 3,900 bearers in Tunisia",
+      "count": 3900,
+      "rank": "#175 most common in Tunisia"
+    },
+    {
+      "id": 90,
+      "name": "Gharbi",
+      "origin": "Jendouba, Tunisia",
+      "meaning": "Western",
+      "history": "The Gharbi surname refers to western origin and is common among families from inland regions.",
+      "first_recorded": "Database records show approximately 3,800 bearers in Tunisia",
+      "count": 3800,
+      "rank": "#178 most common in Tunisia"
+    },
+    {
+      "id": 91,
+      "name": "Ben Salah",
+      "origin": "Mahdia, Tunisia",
+      "meaning": "Son of Salah",
+      "history": "The Ben Salah surname reflects patronymic naming and is widespread across central Tunisia.",
+      "first_recorded": "Database records show approximately 3,700 bearers in Tunisia",
+      "count": 3700,
+      "rank": "#180 most common in Tunisia"
+    },
+    {
+      "id": 92,
+      "name": "Bouazizi",
+      "origin": "Sidi Bouzid, Tunisia",
+      "meaning": "Descendant of Azizi",
+      "history": "The Bouazizi surname originates from central Tunisia and follows the 'Bou-' lineage convention.",
+      "first_recorded": "Database records show approximately 3,600 bearers in Tunisia",
+      "count": 3600,
+      "rank": "#183 most common in Tunisia"
+    },
+    {
+      "id": 93,
+      "name": "Saidi",
+      "origin": "Kef, Tunisia",
+      "meaning": "Happy, fortunate",
+      "history": "The Saidi family name comes from a personal name and is common in northwestern Tunisia.",
+      "first_recorded": "Database records show approximately 3,500 bearers in Tunisia",
+      "count": 3500,
+      "rank": "#185 most common in Tunisia"
+    },
+    {
+      "id": 94,
+      "name": "Ben Ahmed",
+      "origin": "Siliana, Tunisia",
+      "meaning": "Son of Ahmed",
+      "history": "The Ben Ahmed surname is one of the classic patronymic family names spread across rural Tunisia.",
+      "first_recorded": "Database records show approximately 3,400 bearers in Tunisia",
+      "count": 3400,
+      "rank": "#188 most common in Tunisia"
+    },
+    {
+      "id": 95,
+      "name": "Khalfallah",
+      "origin": "Gabès, Tunisia",
+      "meaning": "Successor of God",
+      "history": "The Khalfallah family name has religious origins and is common in southern Tunisia.",
+      "first_recorded": "Database records show approximately 3,300 bearers in Tunisia",
+      "count": 3300,
+      "rank": "#190 most common in Tunisia"
+    },
+    {
+      "id": 96,
+      "name": "Ben Aissa",
+      "origin": "Medenine, Tunisia",
+      "meaning": "Son of Aissa",
+      "history": "The Ben Aissa surname follows patronymic tradition and is prevalent in southeastern Tunisia.",
+      "first_recorded": "Database records show approximately 3,200 bearers in Tunisia",
+      "count": 3200,
+      "rank": "#193 most common in Tunisia"
+    },
+    {
+      "id": 97,
+      "name": "Lahmar",
+      "origin": "Gafsa, Tunisia",
+      "meaning": "Red",
+      "history": "The Lahmar surname originated as a descriptive nickname, often referring to complexion or land.",
+      "first_recorded": "Database records show approximately 3,100 bearers in Tunisia",
+      "count": 3100,
+      "rank": "#195 most common in Tunisia"
+    },
+    {
+      "id": 98,
+      "name": "Ben Rejeb",
+      "origin": "Tunis, Tunisia",
+      "meaning": "Son of Rejeb",
+      "history": "The Ben Rejeb surname has historical presence in Tunis and dates back to notable urban families.",
+      "first_recorded": "Database records show approximately 3,000 bearers in Tunisia",
+      "count": 3000,
+      "rank": "#198 most common in Tunisia"
+    },
+    {
+      "id": 99,
+      "name": "Chaari",
+      "origin": "Sfax, Tunisia",
+      "meaning": "Associated with poetry or expression",
+      "history": "The Chaari surname is derived from cultural or descriptive roots and is common in southern Tunisia.",
+      "first_recorded": "Database records show approximately 2,900 bearers in Tunisia",
+      "count": 2900,
+      "rank": "#200 most common in Tunisia"
+    },
+    {
+      "id": 100,
+      "name": "Ben Saad",
+      "origin": "Kairouan, Tunisia",
+      "meaning": "Son of Saad",
+      "history": "The Ben Saad surname follows patronymic tradition and is historically associated with central Tunisia.",
+      "first_recorded": "Database records show approximately 2,800 bearers in Tunisia",
+      "count": 2800,
+      "rank": "#205 most common in Tunisia"
+    }
+  ],
+  "comments": []
+}
